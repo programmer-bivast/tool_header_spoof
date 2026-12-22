@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Browser Check Spoof",
+  "version": "1.2.0",
+  "description": "Fakes client-side browser capability probing and rewrites the User-Agent / Client Hints request headers on netflix.com (Chrome 109+, CSP-safe injection)",
+  "permissions": ["declarativeNetRequest", "scripting"],
+  "host_permissions": ["https://*.netflix.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.netflix.com/*"],
+      "js": ["injector.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

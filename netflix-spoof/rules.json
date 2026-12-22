@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "User-Agent",
+          "operation": "set",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.109 Safari/537.36"
+        },
+        {
+          "header": "sec-ch-ua",
+          "operation": "set",
+          "value": "\"Not_A Brand\";v=\"8\", \"Chromium\";v=\"120\", \"Google Chrome\";v=\"120\""
+        },
+        {
+          "header": "sec-ch-ua-mobile",
+          "operation": "set",
+          "value": "?0"
+        },
+        {
+          "header": "sec-ch-ua-platform",
+          "operation": "set",
+          "value": "\"Windows\""
+        },
+        {
+          "header": "sec-ch-ua-platform-version",
+          "operation": "set",
+          "value": "\"10.0.0\""
+        },
+        {
+          "header": "sec-ch-ua-arch",
+          "operation": "set",
+          "value": "\"x86\""
+        },
+        {
+          "header": "sec-ch-ua-bitness",
+          "operation": "set",
+          "value": "\"64\""
+        },
+        {
+          "header": "sec-ch-ua-model",
+          "operation": "set",
+          "value": "\"\""
+        },
+        {
+          "header": "sec-ch-ua-full-version-list",
+          "operation": "set",
+          "value": "\"Not_A Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"120.0.6099.109\", \"Google Chrome\";v=\"120.0.6099.109\""
+        },
+        {
+          "header": "sec-ch-ua-wow64",
+          "operation": "set",
+          "value": "?0"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||netflix.com",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "media",
+        "websocket",
+        "xmlhttprequest",
+        "ping",
+        "other"
+      ]
+    }
+  }
+]
